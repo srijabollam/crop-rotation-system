@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Rotation System</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌱 Crop Rotation System</h1>
+        <p>Find suitable crops for your agricultural land</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Enter Your Field Details</h2>
+
+        <form id="cropForm">
+
+            <label for="soil">Select Soil Type:</label>
+            <select id="soil" required>
+                <option value="">Choose Soil</option>
+                <option value="clay">Clay Soil</option>
+                <option value="sandy">Sandy Soil</option>
+                <option value="loamy">Loamy Soil</option>
+                <option value="black">Black Soil</option>
+            </select>
+
+            <label for="season">Select Season:</label>
+            <select id="season" required>
+                <option value="">Choose Season</option>
+                <option value="kharif">Kharif</option>
+                <option value="rabi">Rabi</option>
+                <option value="summer">Summer</option>
+            </select>
+
+            <label for="previousCrop">Previous Crop:</label>
+            <select id="previousCrop" required>
+                <option value="">Choose Previous Crop</option>
+                <option value="rice">Rice</option>
+                <option value="wheat">Wheat</option>
+                <option value="maize">Maize</option>
+                <option value="cotton">Cotton</option>
+                <option value="none">None</option>
+            </select>
+
+            <label for="rainfall">Rainfall Level:</label>
+            <select id="rainfall" required>
+                <option value="">Choose Rainfall</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+
+            <button type="submit">Get Crop Recommendation</button>
+
+        </form>
+
+        <div id="result">
+            <h3>Crop Recommendation</h3>
+            <p>Your recommendation will appear here.</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Crop Rotation System | Student Project</p>
+    </footer>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
